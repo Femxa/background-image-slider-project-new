@@ -1,20 +1,25 @@
 # Slider de imágenes
 
-Implementa el siguiente slider, donde todas las imágenes se encuentran en una carpeta de nombre **img**
+Ejercicio de JavaScript vanilla para crear un slider de imágenes usando un array de URLs directas procedentes de Unsplash. Las imágenes no se almacenan en el proyecto.
 
-[Demo](https://js-beginners.github.io/background-image-slider-project/)
+## Funcionamiento
 
-1. Asocia dos eventos __click__ a cada uno de los botones. Comprueba que funciona correctamente haciendo un simple console.log cuando 
-hagas clic en cada uno de ellos.
-2. Fíjate que el nombre de las imágenes está en una posición del array, pero estas, se encuentran dentro de la carpeta **img**. 
-¿Cómo vas a conseguir el string que representa la URL hacia la imagen correcta? Pon por console.log, la ruta URL a la imagen que corresponde
-a la posición 0 del array.
-3. Muestra la imagen de la posición 0 del array como fondo del contenedor del __slider__
-4. Cada vez que hagas clic en el botón derecho, debes incrementar en uno el índice del array, y actualizar la foto de fondo del contenedor.
-Hay que hacer algo similar para el botón izquierdo.
-5. En algún momento, vas a llegar a la posición **pictures.length-1**. Pero la posición  **pictures.length** no existe! ¿Qué debemos hacer?
+- La primera imagen se muestra al cargar la página.
+- El botón derecho avanza por el array.
+- El botón izquierdo retrocede.
+- La navegación es circular: después de la última imagen vuelve la primera y viceversa.
+- Las imágenes se aplican como fondo del contenedor mediante `background-image`.
 
-### BONUS
-1. Crea una función que te devuelva la ruta URL a la siguiente imagen a mostrar, en función de la posición del array.
-2. Parametriza la carpeta donde se encuentran las imágenes. Es decir, crea una variable global que albergue la carpeta donde se ubican
-todas las imágenes; y úsala en tu código.
+## Estructura
+
+```text
+index.html
+css/main.css
+js/app.js
+```
+
+El proyecto no necesita dependencias externas de JavaScript o CSS. Para probarlo, abre `index.html` directamente en el navegador o sirve la carpeta con cualquier servidor estático.
+
+## Personalización
+
+Edita el array `pictures` de `js/app.js` para añadir o sustituir imágenes. Cada elemento debe ser una URL pública y directa a una imagen.
