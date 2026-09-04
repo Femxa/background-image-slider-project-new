@@ -1,6 +1,9 @@
 # Slider de imágenes
 
-Ejercicio de JavaScript vanilla para crear un slider de imágenes usando un array de URLs directas procedentes de Unsplash. Las imágenes no se almacenan en el proyecto.
+Ejercicio de JavaScript vanilla para crear un slider de imágenes usando un array de URLs directas procedentes de Unsplash. 
+
+[Demo aproximado]([Demo](https://js-beginners.github.io/background-image-slider-project/)
+)
 
 ## Funcionamiento
 

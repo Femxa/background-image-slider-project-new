@@ -6,35 +6,4 @@ const pictures = [
   "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85"
 ];
 
-const imageContainer = document.querySelector(".img-container");
-const leftButton = document.querySelector(".btn-left");
-const rightButton = document.querySelector(".btn-right");
-let currentPicture = 0;
-
-function showPicture() {
-  imageContainer.style.backgroundImage = `url("${pictures[currentPicture]}")`;
-}
-
-function changePicture(step) {
-  currentPicture += step;
-
-  if (currentPicture < 0) {
-    currentPicture = pictures.length - 1;
-  }
-
-  if (currentPicture === pictures.length) {
-    currentPicture = 0;
-  }
-
-  showPicture();
-}
-
-leftButton.addEventListener("click", function() {
-  changePicture(-1);
-});
-
-rightButton.addEventListener("click", function() {
-  changePicture(1);
-});
-
-showPicture();
+// Tu código aquí
