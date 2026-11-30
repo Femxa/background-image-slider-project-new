@@ -2,8 +2,6 @@
 
 Ejercicio de JavaScript vanilla para crear un slider de imágenes usando un array de URLs directas procedentes de Unsplash. 
 
-[Demo aproximado](https://js-beginners.github.io/background-image-slider-project/)
-
 Consulta el comportamiento esperado en la [demo de GitHub Pages](https://femxa.github.io/background-image-slider-project-new/) cuando esté publicada desde la rama `solution`.
 
 ## Pistas para resolverlo
