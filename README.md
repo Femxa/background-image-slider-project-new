@@ -4,12 +4,22 @@ Ejercicio de JavaScript vanilla para crear un slider de imágenes usando un arra
 
 [Demo aproximado](https://js-beginners.github.io/background-image-slider-project/)
 
+Consulta el comportamiento esperado en la [demo de GitHub Pages](https://femxa.github.io/background-image-slider-project-new/) cuando esté publicada desde la rama `solution`.
+
 ## Pistas para resolverlo
 
 1. **Piensa en el estado.** ¿Qué dato debe recordar la aplicación para saber qué imagen mostrar? El array `pictures` ya contiene las URLs; valora si necesitas una variable para la posición actual.
 2. **Recupera los elementos del DOM.** Localiza los dos botones con los que interactúa el usuario y el contenedor cuyo fondo debe actualizarse. Puedes usar `document.querySelector`.
 3. **Asocia los eventos.** Usa `addEventListener("click", ...)` para ejecutar una función cuando se pulse cada botón.
 4. **Actualiza el estado y la interfaz.** En cada clic, cambia la posición actual y después muestra la imagen correspondiente mediante `backgroundImage`. Ten en cuenta qué ocurre al superar los extremos del array. Muestra también la primera imagen al cargar la página.
+
+Por ejemplo, así se aplica una imagen de fondo a un elemento. La propiedad CSS `background-image` se escribe `backgroundImage` en JavaScript:
+
+```js
+const panel = document.querySelector(".img-container");
+const imagen = "https://example.com/paisaje.jpg";
+panel.style.backgroundImage = `url("${imagen}")`;
+```
 
 ## Funcionamiento
 
