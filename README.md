@@ -2,6 +2,13 @@
 
 Ejercicio de JavaScript vanilla para crear un slider de imágenes usando un array de URLs directas procedentes de Unsplash. Las imágenes no se almacenan en el proyecto.
 
+## Pistas para resolverlo
+
+1. **Piensa en el estado.** ¿Qué dato debe recordar la aplicación para saber qué imagen mostrar? El array `pictures` ya contiene las URLs; valora si necesitas una variable para la posición actual.
+2. **Recupera los elementos del DOM.** Localiza los dos botones con los que interactúa el usuario y el contenedor cuyo fondo debe actualizarse. Puedes usar `document.querySelector`.
+3. **Asocia los eventos.** Usa `addEventListener("click", ...)` para ejecutar una función cuando se pulse cada botón.
+4. **Actualiza el estado y la interfaz.** En cada clic, cambia la posición actual y después muestra la imagen correspondiente mediante `backgroundImage`. Ten en cuenta qué ocurre al superar los extremos del array. Muestra también la primera imagen al cargar la página.
+
 ## Funcionamiento
 
 - La primera imagen se muestra al cargar la página.
